@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calc Board – Privacy Policy</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Calc Board – Privacy Policy</h1>
+<p><strong>Last updated:</strong> December 8, 2026</p>
+<p>Calc Board ("the app") is a monday.com marketplace app made by Ofer Lazmi, an individual developer ("we", "us"). This policy explains what data the app uses, why, and how it is protected. Contact: <a href="mailto:oferlzm@gmail.com">oferlzm@gmail.com</a>.</p>
+
+<h2>1. What the app does</h2>
+<p>Calc Board adds a dashboard formula widget and an automation action ("Write rollup to Number column"). It reads number and status column values from the boards you select, calculates totals, averages, counts and formulas, and (for the automation) writes one result into a Number column you choose.</p>
+
+<h2>2. Data we process</h2>
+<table><tr><th>Data</th><th>Why</th><th>Stored?</th></tr>
+<tr><td>monday.com account id, user id and app subscription plan</td><td>To identify the account, check the plan limits and keep tokens separate per account</td><td>Yes, as keys and a short-lived plan cache</td></tr>
+<tr><td>OAuth access token for monday.com</td><td>So the automation can read the source boards and write the result when it runs without you</td><td>Yes, encrypted (AES-256-GCM) in monday-code Secure Storage</td></tr>
+<tr><td>Board, item, group and column values you select</td><td>To compute the result you asked for</td><td>No. Values are read on demand and kept in memory only while the calculation runs</td></tr>
+<tr><td>Run history: board, item and column ids, the aggregation type, the result number and per-board subtotals of the last 20 automation runs</td><td>To show "Recent runs" and the per-board breakdown so you can audit results</td><td>Yes, last 20 runs per account in monday-code storage</td></tr>
+<tr><td>Formula ids (count only)</td><td>To enforce the number of formulas your plan allows</td><td>Yes</td></tr>
+<tr><td>Widget settings (formula, variables, formatting)</td><td>To show your widget</td><td>Stored by monday.com in the widget settings, not by us</td></tr>
+</table>
+<p>We do not collect names, email addresses, phone numbers or other personal details, and we do not use cookies for tracking or advertising. We do not sell, rent or share your data with anyone.</p>
+
+<h2>3. Where data is processed</h2>
+<p>The app runs entirely on monday code (monday.com's hosting service, EU region) and talks only to monday.com services: <code>api.monday.com</code> (reading and writing board data) and <code>auth.monday.com</code> (OAuth sign-in). No other third-party services, analytics or trackers are used.</p>
+
+<h2>4. Security</h2>
+<ul>
+<li>All traffic uses HTTPS with TLS 1.2 or higher; HSTS is enabled.</li>
+<li>OAuth tokens are encrypted with AES-256-GCM before storage, and stored in monday-code Secure Storage.</li>
+<li>Every request is authenticated with a token signed by monday.com (session tokens for the widget, signed JWTs for automations and webhooks).</li>
+<li>Secrets are kept in monday-code environment secrets and never in the code repository.</li>
+<li>Logs contain technical events (errors, account id, run timing) and no board values or tokens. Logs are kept by monday code under its retention policy.</li>
+</ul>
+
+<h2>5. Retention and deletion</h2>
+<p>When the app is uninstalled, we delete the account's OAuth token, plan cache and formula index right away. The run history (last 20 runs; ids and numbers only, no names or text) stays in monday-code storage linked to your account id and is overwritten by newer runs. You can ask us to delete all data for your account at any time by emailing <a href="mailto:oferlzm@gmail.com">oferlzm@gmail.com</a>; we answer within 2 business days and delete within 10 days.</p>
+
+<h2>6. Your rights</h2>
+<p>Depending on where you live (for example under GDPR), you may have the right to access, correct or delete your data, or to object to processing. Email us and we will help.</p>
+
+<h2>7. Children</h2><p>The app is a business tool and is not meant for children under 16.</p>
+<h2>8. Changes</h2><p>If this policy changes we will update the date above. Material changes will be noted on this page.</p>
+<footer>© 2026 Ofer Lazmi · <a href="terms.html">Terms of Service</a> · <a href="how-to-use.html">How to use</a> · <a href="pricing.html">Pricing</a></footer>
+</body></html>

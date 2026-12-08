@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to use Calc Board</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>How to use Calc Board</h1>
+<p>Calc Board adds two things to monday.com: a <strong>dashboard widget</strong> that calculates formulas across boards, and an <strong>automation action</strong> that writes a rollup (sum, average, min, max or count) into a Number column.</p>
+<h2>Before you start</h2>
+<ul><li>A monday.com account where you can add dashboard widgets and automations.</li>
+<li>Boards with Number (or Status) columns you want to calculate.</li>
+<li>The automation action is part of the Pro plan. The widget works on every plan, including Free.</li></ul>
+<h2>Install</h2>
+<ol><li>Open Calc Board in the monday.com apps marketplace and click <em>Install</em>.</li>
+<li>Choose who can use the app and approve the permissions.</li>
+<li>The first time you open the widget, click <em>Connect</em> so Calc Board can read your boards. You are sent back to monday.com when done.</li></ol>
+<h2>Dashboard widget: first formula</h2>
+<ol><li>Open a dashboard, click <em>Add widget</em> and choose <em>Calc Board</em>. Connect the boards you want to use.</li>
+<li>Click the pencil icon. Give the formula a name.</li>
+<li>Under <em>Variables</em>, add a variable: pick a board, a Number or Status column, and optionally groups.</li>
+<li>Write the formula using the variable chips and functions, for example <code>SUM(Revenue) - SUM(Cost)</code> or <code>SUM(Revenue, Status = "Done") / COUNT(Deals)</code>. The editor shows "Formula OK" when it is valid.</li>
+<li>Choose the format (number, currency or percent, decimals, unit) and click <em>Save</em>.</li></ol>
+<p><img src="img/editor.png" alt="Formula editor"></p>
+<p>The widget shows the result, a per-board breakdown, and the recent runs, so you can check where each number comes from.</p>
+<p><img src="img/breakdown.png" alt="Result and per-board breakdown"></p>
+<h2>Automation: write a rollup to a Number column (Pro)</h2>
+<ol><li>On the board that holds the summary item, click <em>Automate</em> → <em>Create from scratch</em>.</li>
+<li>Pick a trigger, for example <em>When an item is created</em> or <em>Every day</em>.</li>
+<li>For the action, search for <em>Calc Board</em> and choose <em>Write rollup to Number column</em>.</li>
+<li>Fill the sentence: the aggregation (Sum, Average, Min, Max, Count), the source board and its Number column, then the result column and the summary item. Each recipe reads one source board; create one recipe per source board if you need more.</li>
+<li>Click <em>Create automation</em>. Each run writes the new value into the result column and appears in the widget's recent runs.</li></ol>
+<p><img src="img/automation.png" alt="Automation result in a Number column"></p>
+<h2>Plans</h2>
+<p>Free: 1 formula, 2 boards. Basic ($19/month): 5 formulas, 5 boards. Standard ($29/month): 25 formulas, 20 boards. Pro ($59/month): unlimited formulas and boards, plus the automation action (up to 100 items per minute). Board limits count distinct boards per account.</p>
+<h2>Need help?</h2>
+<p>Email <a href="mailto:oferlzm@gmail.com">oferlzm@gmail.com</a>. We reply within 2 business days.</p>
+</body></html>
